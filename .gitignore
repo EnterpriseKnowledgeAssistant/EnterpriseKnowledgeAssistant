@@ -1,0 +1,4 @@
+venv/
+.env
+vectorstore_db/
+__pycache__/
